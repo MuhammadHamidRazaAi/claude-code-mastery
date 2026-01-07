@@ -1,0 +1,18 @@
+{
+  "api-docs-generator": {
+    "type": "http",
+    "url": "https://api-docs-generator.example.com",
+    "headers": {
+      "Authorization": "Bearer ${DOCS_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "code-analysis-service": {
+    "type": "http",
+    "url": "https://code-analysis.example.com",
+    "headers": {
+      "Authorization": "Bearer ${ANALYSIS_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  }
+}

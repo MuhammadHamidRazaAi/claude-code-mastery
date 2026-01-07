@@ -1,0 +1,10 @@
+{
+  "github-api": {
+    "type": "http",
+    "url": "https://api.github.com",
+    "headers": {
+      "Authorization": "Bearer ${GITHUB_TOKEN}",
+      "Accept": "application/vnd.github.v3+json"
+    }
+  }
+}

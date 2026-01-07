@@ -1,0 +1,34 @@
+{
+  "lms-api": {
+    "type": "http",
+    "url": "https://api.learning-platform.com/v1",
+    "headers": {
+      "Authorization": "Bearer ${LMS_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "content-repository": {
+    "type": "http",
+    "url": "https://api.learning-platform.com/v1/content",
+    "headers": {
+      "Authorization": "Bearer ${CONTENT_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "student-analytics": {
+    "type": "http",
+    "url": "https://api.learning-platform.com/v1/analytics",
+    "headers": {
+      "Authorization": "Bearer ${ANALYTICS_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "assessment-service": {
+    "type": "http",
+    "url": "https://api.learning-platform.com/v1/assessments",
+    "headers": {
+      "Authorization": "Bearer ${ASSESSMENT_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  }
+}

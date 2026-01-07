@@ -105,6 +105,45 @@ Each project in the `projects/` directory includes:
 - `agents/` - Custom agents
 - `mcp/` - MCP configurations
 
+## Practical Implementation Status
+
+This repository now includes practical implementations for several projects:
+
+### Project 1: Basic Skill Builder
+- **Skills**: PR template skill with good/bad examples
+- **Source**: PR generator utility
+- **Tests**: Unit tests for functionality
+- **Examples**: Good and bad PR examples
+
+### Project 2: Simple MCP Connector
+- **MCP**: GitHub API connector configuration
+- **Skills**: GitHub PR review process
+- **Source**: GitHub API client implementation
+- **Tests**: API client tests
+
+### Project 3: Subagent Explorer
+- **Agents**: Code analyzer subagent
+- **Skills**: Code quality standards
+- **Source**: Subagent framework
+- **Tests**: Framework tests
+
+### Project 4: Todo CLI with Skills
+- **Skills**: Todo management standards
+- **Source**: Full CLI application
+- **Tests**: Application tests
+
+### Project 5: Weather MCP Assistant
+- **MCP**: Weather API connector
+- **Skills**: Weather report standards
+- **Source**: Weather service implementation
+- **Tests**: Service tests
+
+### Project 6: Combined Docs Helper
+- **Agents**: Documentation analyzer
+- **Skills**: Documentation standards
+- **MCP**: API documentation generator
+- **Source**: Documentation generator
+
 ## Getting Started
 
 1. Install Claude Code: `npm install -g @anthropic-ai/code`

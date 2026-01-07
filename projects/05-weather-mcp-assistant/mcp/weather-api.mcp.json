@@ -1,0 +1,9 @@
+{
+  "openweathermap": {
+    "type": "http",
+    "url": "https://api.openweathermap.org/data/2.5",
+    "params": {
+      "appid": "${WEATHER_API_KEY}"
+    }
+  }
+}

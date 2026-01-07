@@ -1,0 +1,34 @@
+{
+  "product-api": {
+    "type": "http",
+    "url": "https://api.ecommerce-platform.com/v1/products",
+    "headers": {
+      "Authorization": "Bearer ${ECOMMERCE_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "inventory-api": {
+    "type": "http",
+    "url": "https://api.ecommerce-platform.com/v1/inventory",
+    "headers": {
+      "Authorization": "Bearer ${INVENTORY_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "customer-api": {
+    "type": "http",
+    "url": "https://api.ecommerce-platform.com/v1/customers",
+    "headers": {
+      "Authorization": "Bearer ${CUSTOMER_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  },
+  "analytics-api": {
+    "type": "http",
+    "url": "https://api.ecommerce-platform.com/v1/analytics",
+    "headers": {
+      "Authorization": "Bearer ${ANALYTICS_API_KEY}",
+      "Content-Type": "application/json"
+    }
+  }
+}
